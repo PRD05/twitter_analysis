@@ -1,0 +1,11 @@
+Django>=5.2.8
+selenium>=4.15.0
+webdriver-manager>=4.0.0
+python-decouple>=3.8
+psycopg2-binary>=2.9.0
+djangorestframework>=3.14.0
+drf-yasg>=1.21.7
+undetected-chromedriver>=3.5.4
+twikit>=1.0.0
+requests>=2.31.0
+
